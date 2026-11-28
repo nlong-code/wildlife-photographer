@@ -1,0 +1,29 @@
+.app-shell { width: min(1120px, calc(100% - 40px)); margin: 0 auto; padding: 38px 0 24px; }
+.top-header { display: flex; align-items: center; gap: 19px; margin-bottom: 27px; }
+.brand-mark { width: 66px; height: 66px; display: grid; place-items: center; background: #244c39; color: white; border-radius: 19px; font-size: 30px; box-shadow: 0 8px 20px #244c3925; }
+.eyebrow { margin: 0 0 5px; color: #9a7442; font-size: 10px; letter-spacing: 2.5px; font-weight: 700; }
+h1 { font: 800 clamp(27px, 4vw, 40px)/1.1 'Playfair Display', Georgia, serif; margin: 0; color: #203d2e; }
+.subtitle { margin: 7px 0 0; color: #788276; font-size: 13px; }
+.scoreboard { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 17px; }
+.stat { display: flex; align-items: center; gap: 13px; background: #fff; border: 1px solid #e6e4d9; border-radius: 14px; padding: 15px 19px; box-shadow: 0 4px 14px #273c2b08; }
+.stat-icon { font-size: 24px; }.stat-label { display: block; color: #8a9388; font-size: 9px; font-weight: 700; letter-spacing: 1.4px; margin-bottom: 3px; }.stat strong { color: #244c39; font: 700 23px 'Playfair Display', Georgia, serif; }
+.game-card { background: white; border-radius: 19px; padding: 18px; box-shadow: 0 12px 35px #243a2b12; border: 1px solid #e8e6dc; }
+.scene-heading { display: flex; justify-content: space-between; align-items: center; padding: 2px 3px 14px; color: #365640; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; }.live-dot { display: inline-block; width: 7px; height: 7px; background: #7aa66a; border-radius: 50%; margin-right: 7px; box-shadow: 0 0 0 4px #7aa66a20; }.scene-location { color: #9ca397; font-size: 9px; }
+.wildlife-scene { height: 390px; position: relative; overflow: hidden; border-radius: 13px; background: linear-gradient(180deg, #91c4c3 0%, #d5d9a5 53%, #d5ad68 54%, #9b844d 100%); isolation: isolate; }
+.wildlife-scene::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, transparent 0 53%, #74834a 54%, #a18a50 100%); }
+.wildlife-scene::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 34%; background: repeating-linear-gradient(100deg, transparent 0 24px, #5c754344 25px 27px, transparent 28px 47px), linear-gradient(0deg, #716d3c 0%, #b29a5d 90%); z-index: -1; }
+.sun { position: absolute; right: 12%; top: 12%; width: 76px; height: 76px; border-radius: 50%; background: #f7d78b; box-shadow: 0 0 0 17px #f7d78b22, 0 0 65px #fff1b5aa; }
+.scene-label { position: absolute; top: 22px; left: 25px; color: #fff; font-size: 10px; letter-spacing: 2px; font-weight: 700; text-shadow: 0 1px 4px #344b3b88; }
+.animal-track { position: absolute; inset: 0; overflow: hidden; }
+.animal-image { position: absolute; bottom: 12%; width: clamp(190px, 27vw, 280px); height: 235px; object-fit: contain; transform: translateX(-50%); filter: drop-shadow(0 13px 7px #24301d55); transition: filter .15s; }
+.photo-flash { filter: drop-shadow(0 0 18px #fff) brightness(1.2); }
+.scene-bottom { position: absolute; bottom: 12px; left: 20px; right: 20px; display: flex; justify-content: space-between; color: #fff9e8; font-size: 9px; font-weight: 700; letter-spacing: 1.5px; text-shadow: 0 1px 4px #3338; }
+.game-controls { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding: 18px 4px 7px; }.animal-name { display: block; font: 700 22px 'Playfair Display', Georgia, serif; color: #244c39; }.animal-fact { color: #899287; font-size: 12px; }
+.camera-button { border: 0; background: #c47b36; color: #fff; border-radius: 11px; padding: 13px 22px; display: flex; align-items: center; gap: 10px; font-size: 11px; font-weight: 700; letter-spacing: 1px; cursor: pointer; box-shadow: 0 5px 13px #c47b3633; transition: transform .15s, background .15s; }.camera-button:hover:not(:disabled) { transform: translateY(-2px); background: #ad682a; }.camera-button:disabled { opacity: .48; cursor: not-allowed; }.camera-symbol { font-size: 21px; }
+.game-message { min-height: 20px; text-align: center; margin: 12px 0 1px; color: #627565; font-size: 12px; }
+.utility-controls { display: flex; justify-content: center; gap: 10px; margin: 17px 0 25px; }.secondary-button { border: 1px solid #d7ddcf; background: #fff; color: #365640; border-radius: 9px; padding: 10px 17px; font-size: 11px; font-weight: 700; cursor: pointer; }.secondary-button:hover { background: #edf2e9; }.reset-button { color: #9a7442; }
+footer { text-align: center; color: #a0a69b; font-size: 9px; letter-spacing: 1.4px; }footer span { color: #c47b36; margin: 0 5px; }
+@media (max-width: 650px) { .app-shell { width: min(100% - 22px, 540px); padding-top: 22px; }.brand-mark { width: 53px; height: 53px; }.scoreboard { gap: 7px; }.stat { padding: 11px 8px; gap: 7px; }.stat-icon { font-size: 18px; }.stat-label { font-size: 7px; letter-spacing: .7px; }.stat strong { font-size: 18px; }.wildlife-scene { height: 330px; }.animal-image { height: 200px; }.game-card { padding: 11px; }.scene-location { font-size: 7px; } }
+.wildlife-scene { background: linear-gradient(180deg, #6b8b6a20, #53643b22), url('./assets/savanna-bg.svg') center / cover no-repeat; }
+.wildlife-scene::before { background: linear-gradient(180deg, transparent 0 55%, #68794333 56%, #7c704233 100%); }
+.wildlife-scene::after { background: repeating-linear-gradient(100deg, transparent 0 24px, #5c754344 25px 27px, transparent 28px 47px), linear-gradient(0deg, #716d3c55 0%, #b29a5d22 90%); }
