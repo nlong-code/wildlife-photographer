@@ -8,9 +8,9 @@ import { useEffect, useRef, useState } from 'react';
 import './App.css';
 import CameraButton from './components/CameraButton';
 // Animal image filenames are stored as local paths in the array below.
-const lionImage = '/images/lion.png';
-const elephantImage = '/images/elephant.png';
-const wolfImage = '/images/wolf.png';
+const lionImage = `${import.meta.env.BASE_URL}images/lion.png`;
+const elephantImage = `${import.meta.env.BASE_URL}images/elephant.png`;
+const wolfImage = `${import.meta.env.BASE_URL}images/wolf.png`;
 
 // Array of animal objects. Each image is a local transparent PNG asset.
 const animals = [
@@ -67,7 +67,9 @@ export default function App() {
   // Plays the included MP3 shutter sound after a camera-button click.
   function playCameraSound() {
     // Play the included MP3 shutter effect after the user presses the camera button.
-    const shutterAudio = new Audio('/sounds/camera-shutter.mp3');
+    const shutterAudio = new Audio(
+  `${import.meta.env.BASE_URL}sounds/camera-shutter.mp3`
+);
     shutterAudio.volume = 0.65;
     shutterAudio.play().catch(() => {
       setMessage('Photo captured! (Your browser blocked the shutter sound.)');
