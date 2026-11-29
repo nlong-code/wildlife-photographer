@@ -49,6 +49,7 @@ The game includes wildlife such as:
 - Completed rounds
 - Custom CSS styling and background
 
+
 ## ⚙️ Installation and Setup
 
 To run this project on your computer:
@@ -56,7 +57,7 @@ To run this project on your computer:
 1. Clone the repository:
 
    ```bash
-   git clone YOUR-GITHUB-REPOSITORY-URL
+   git clone https://github.com/nlong-code/wildlife-photographer.git
    ```
 
 2. Open the project folder in VS Code.
@@ -77,9 +78,15 @@ To run this project on your computer:
 
 ## 🌐 Live Demo
 
-Play the game here:
+Play the Wildlife Photographer Game here:
 
-PASTE YOUR GITHUB PAGES WEBSITE LINK HERE
+https://nlong-code.github.io/wildlife-photographer/
+
+## 📂 GitHub Repository
+
+View the source code here:
+
+https://github.com/nlong-code/wildlife-photographer
 
 ## 📁 Project Structure
 
